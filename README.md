@@ -3,7 +3,7 @@
 Desenvolvedor full stack em Curitiba/PR, em transição de carreira depois de 7 anos no varejo (2 como gerente de loja).
 Construo sistemas de gestão para empresas com **Node.js, TypeScript, NestJS, PostgreSQL e React**.
 
-- 🏗️ Construí do zero o **ERP E/Ads**, um SaaS multiempresa para comércio e indústria, publicado em produção → [veja o case](https://github.com/SEU-USUARIO/erp-eads-showcase)
+- 🏗️ Construí do zero o **ERP E/Ads**, um SaaS multiempresa para comércio e indústria, publicado em produção → [veja o case](https://github.com/eduassunc/erp-eads-showcase)
 - 🤖 Trabalho com automação e IA para empresas na [E/Ads](https://eadscodesign.com.br)
 - 🎯 Procurando minha primeira vaga como desenvolvedor back-end ou full stack
 - 💼 [LinkedIn](https://www.linkedin.com/in/eduardo-assun%C3%A7%C3%A3o-dos-santos-a100132b3/)
